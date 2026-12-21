@@ -70,6 +70,14 @@ immediately without building anything.
   multipliers, zone walls) without touching logic.
 - **`Shared/Config/Events.lua`** — toggle seasonal events and the weekly limited Mochi.
 
+## Documentation
+
+- [DESIGN.md](docs/DESIGN.md) — full game design document (core loop, currencies, progression, monetization).
+- [ARCHITECTURE.md](docs/ARCHITECTURE.md) — services, data schema, remote events, anti-exploit, performance.
+- [ECONOMY.md](docs/ECONOMY.md) — balancing numbers (odds, eggs, zones, gem packs, battle pass).
+- [RELEASE.md](RELEASE.md) — release runbook and pre-launch checklist.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — how to contribute.
+
 ## Releasing
 
 See [RELEASE.md](RELEASE.md) for the full step-by-step runbook and pre-launch checklist.
