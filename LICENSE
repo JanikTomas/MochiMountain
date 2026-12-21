@@ -1,21 +1,47 @@
-MIT License
+MOCHI MOUNTAIN LIMITED LICENSE
+Version 1.0 — 2026-12-21
 
-Copyright (c) 2026 Mochi Mountain contributors
+Copyright (c) 2026 JanikTomas. All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This License governs use of the software and associated files in this repository
+(the "Software").
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. DEFINITIONS
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   "Licensor" means JanikTomas (https://github.com/JanikTomas).
+
+   "Licensees" means, collectively and individually:
+     (a) JanikTomas (https://github.com/JanikTomas); and
+     (b) KittyPleaser69 (https://github.com/KittyPleaser69).
+
+2. GRANT
+
+   The Licensor grants each Licensee a non-exclusive, worldwide, royalty-free,
+   irrevocable, sublicensable, transferable license to use, reproduce, modify,
+   prepare derivative works of, publish, distribute, and otherwise exploit the
+   Software, in source or binary form, for any purpose, commercial or otherwise.
+
+3. NO GRANT TO OTHERS
+
+   No license or right is granted to any person or entity that is not named as a
+   Licensee in Section 1. All such persons and entities are prohibited from
+   using, reproducing, modifying, distributing, selling, or creating derivative
+   works of the Software, in whole or in part. Availability of the Software in
+   this repository is for the Licensees and for public viewing only; viewing the
+   Software does not convey any license or right of use.
+
+4. CONTRIBUTIONS
+
+   By submitting a contribution to the Software, the contributor grants the
+   Licensor a perpetual, worldwide, royalty-free, sublicensable license to use,
+   reproduce, modify, and distribute the contribution as part of the Software,
+   and agrees that the contribution is governed by this License.
+
+5. NO WARRANTY / NO LIABILITY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

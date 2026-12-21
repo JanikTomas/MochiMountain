@@ -1,7 +1,11 @@
 # Contributing to Mochi Mountain
 
-Thanks for contributing. This project is an open-source Roblox idle collector, so anyone is
-welcome to open issues or pull requests — code, balance tuning, docs, or bug reports.
+Thanks for contributing. Pull requests and issues are welcome — code, balance tuning, docs, or
+bug reports.
+
+> Note: this is a **source-available** project under a limited license (see [LICENSE](LICENSE)).
+> Only the named licensees may *use* the code; anyone may still *contribute*, and contributions
+> are governed by the same license.
 
 ## Prerequisites
 

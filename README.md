@@ -81,3 +81,8 @@ immediately without building anything.
 ## Releasing
 
 See [RELEASE.md](RELEASE.md) for the full step-by-step runbook and pre-launch checklist.
+
+## License
+
+Source-available under a limited license — see [LICENSE](LICENSE). Only the named licensees may
+use the code; anyone may contribute, and contributions are governed by the same license.
