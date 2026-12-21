@@ -60,7 +60,3 @@ decide dough, gems, or a hatch outcome, it is wrong.
 3. Don't commit real asset IDs — `AssetIds.lua` must stay on placeholder `0`s so forks don't
    accidentally wire someone else's products.
 4. Don't commit `.rbxl`/`.rbxlx` binaries; the source of truth is `src/` via Rojo.
-
-## Code of conduct
-
-See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
